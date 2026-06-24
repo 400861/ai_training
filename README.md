@@ -2,7 +2,7 @@
 
 A sandbox project for exploring **Claude Code** and learning how to use AI in day-to-day software development.
 
-## Purpose
+## Purpose (For training )
 
 This repo is a personal training ground to get hands-on with Claude Code — an AI coding agent that runs in the terminal, IDE, and desktop app. The goal is to build intuition for using AI in the everyday development loop: exploring code, writing features, debugging, refactoring, and managing git.
 
